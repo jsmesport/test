@@ -1,0 +1,6 @@
+{
+  "name": "QR ID Manager",
+  "description": "Application de numérisation de cartes d'identité avec QR Code et extraction automatique de photo d'identité.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

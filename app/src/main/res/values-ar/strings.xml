@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">QR ID Manager</string>
+    <string name="app_subtitle">مسح الهوية دون اتصال بالإنترنت</string>
+
+    <string name="nav_back">رجوع</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_confirm_save">تأكيد وحفظ</string>
+    <string name="action_cancel_rescan">إلغاء / إعادة المسح</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_manual_crop">قص يدوي</string>
+
+    <string name="dashboard_badge_local">تخزين محلي آمن</string>
+    <string name="dashboard_registered_count_label">الأشخاص المسجلون</string>
+    <string name="dashboard_scan_qr_button">مسح رمز QR</string>
+    <string name="dashboard_scan_qr_desc">قراءة رمز QR واستخراج الصورة تلقائياً</string>
+    <string name="dashboard_people_button">الأشخاص المسجلون</string>
+    <string name="dashboard_people_desc">عرض أو بحث أو تعديل أو حذف السجلات</string>
+    <string name="dashboard_export_button">تصدير البيانات</string>
+    <string name="dashboard_export_desc">ملف CSV متوافق مع Excel أو أرشيف ZIP مع الصور</string>
+    <string name="dashboard_guide_title">وضعية الوثيقة</string>
+    <string name="dashboard_guide_desc">ضع رمز QR والصورة الشخصية جنباً إلى جنب داخل إطار الكاميرا.</string>
+    <string name="dashboard_language_label">اللغة</string>
+
+    <string name="scanner_title">مسح وثيقة</string>
+    <string name="scanner_instruction">وجّه الكاميرا نحو الوثيقة التي تحتوي على رمز QR والصورة</string>
+    <string name="scanner_detecting">جارٍ البحث عن رمز QR…</string>
+    <string name="scanner_processing">جارٍ استخراج البيانات والصورة…</string>
+    <string name="scanner_torch_on">تشغيل الفلاش</string>
+    <string name="scanner_torch_off">إيقاف الفلاش</string>
+    <string name="scanner_permission_title">مطلوب إذن الكاميرا</string>
+    <string name="scanner_permission_desc">الوصول إلى الكاميرا ضروري لمسح رموز QR واستخراج الصورة الشخصية من الوثيقة.</string>
+    <string name="scanner_permission_grant">السماح بالكاميرا</string>
+    <string name="scanner_permission_denied">تم رفض الإذن. يرجى تفعيل الكاميرا من إعدادات الجهاز.</string>
+    <string name="scanner_open_settings">فتح الإعدادات</string>
+    <string name="scanner_error_invalid_qr">رمز QR غير صالح أو غير مكتمل: %1$s</string>
+    <string name="scanner_error_duplicate_session">تم مسح رمز QR هذا بالفعل في هذه الجلسة.</string>
+    <string name="scanner_error_duplicate_db">هذا الشخص مسجل بالفعل في قاعدة البيانات (%1$s %2$s).</string>
+    <string name="scanner_error_multiple_qr">تم اكتشاف عدة رموز QR. ركّز على وثيقة واحدة فقط.</string>
+    <string name="scanner_error_capture_failed">فشل التقاط الصورة. يرجى تثبيت الجهاز.</string>
+    <string name="scanner_error_low_light">إضاءة منخفضة. قم بتشغيل الفلاش.</string>
+    <string name="scanner_layout_chip">التخطيط: %1$s</string>
+
+    <string name="layout_auto">تلقائي</string>
+    <string name="layout_photo_right">الصورة على اليمين</string>
+    <string name="layout_photo_left">الصورة على اليسار</string>
+    <string name="layout_photo_above">الصورة في الأعلى</string>
+    <string name="layout_photo_below">الصورة في الأسفل</string>
+
+    <string name="cropper_title">قص الصورة الشخصية</string>
+    <string name="cropper_instruction">حرّك الإطار وغيّر حجمه حول الصورة الشخصية</string>
+    <string name="cropper_apply">اعتماد القص</string>
+    <string name="cropper_reset">إعادة ضبط</string>
+    <string name="extraction_confidence_high">اكتشاف تلقائي: دقة عالية</string>
+    <string name="extraction_confidence_medium">اكتشاف تلقائي: يرجى التحقق من الإطار</string>
+    <string name="extraction_confidence_low">صورة غير مؤكدة: يُنصح بالقص اليدوي</string>
+
+    <string name="confirm_title">تأكيد التسجيل</string>
+    <string name="confirm_subtitle">تحقق من المعلومات المستخرجة والصورة قبل الحفظ</string>
+    <string name="field_first_name">الاسم الأول</string>
+    <string name="field_last_name">الاسم العائلي</string>
+    <string name="field_dob">تاريخ الميلاد</string>
+    <string name="field_identifier">المعرّف</string>
+    <string name="field_registration_date">تاريخ التسجيل</string>
+    <string name="field_qr_raw">محتوى رمز QR الخام</string>
+    <string name="field_photo">الصورة الشخصية</string>
+    <string name="confirm_saved_toast">تم حفظ التسجيل بنجاح</string>
+    <string name="confirm_validation_error">الاسم الأول والاسم العائلي مطلوبان.</string>
+
+    <string name="people_title">الأشخاص المسجلون</string>
+    <string name="people_search_hint">ابحث بالاسم الأول أو العائلي…</string>
+    <string name="people_empty_title">لا توجد سجلات</string>
+    <string name="people_empty_desc">امسح وثيقة تحتوي على رمز QR لحفظ أول سجل.</string>
+    <string name="people_no_results">لا توجد نتائج لـ « %1$s »</string>
+    <string name="people_count_format">%1$d سجل</string>
+    <string name="sort_label">ترتيب حسب</string>
+    <string name="sort_date_desc">الأحدث أولاً</string>
+    <string name="sort_date_asc">الأقدم أولاً</string>
+    <string name="sort_last_name_asc">الاسم العائلي (أ ← ي)</string>
+    <string name="sort_first_name_asc">الاسم الأول (أ ← ي)</string>
+
+    <string name="details_title">بطاقة الهوية</string>
+    <string name="details_id_format">رقم %1$d</string>
+    <string name="details_edit_title">تعديل المعلومات</string>
+    <string name="details_delete_title">هل تريد حذف هذا السجل؟</string>
+    <string name="details_delete_message">سيؤدي هذا إلى حذف %1$s %2$s وصورته نهائياً من الجهاز.</string>
+    <string name="details_deleted_toast">تم حذف السجل</string>
+    <string name="details_updated_toast">تم تحديث السجل</string>
+    <string name="details_photo_missing">الصورة غير موجودة</string>
+
+    <string name="export_title">تصدير البيانات</string>
+    <string name="export_summary_title">ملخص قاعدة البيانات المحلية</string>
+    <string name="export_summary_desc">%1$d شخص مسجل جاهز للتصدير.</string>
+    <string name="export_csv_title">تصدير CSV (Excel)</string>
+    <string name="export_csv_desc">جدول بيانات UTF-8 بفاصلة منقوطة متوافق مع Microsoft Excel.</string>
+    <string name="export_csv_button">إنشاء ملف CSV</string>
+    <string name="export_zip_title">تصدير أرشيف ZIP كامل</string>
+    <string name="export_zip_desc">يحتوي على ملف CSV وجميع الصور المرتبطة داخل مجلد photos/.</string>
+    <string name="export_zip_button">إنشاء أرشيف ZIP</string>
+    <string name="export_empty_warning">لا توجد بيانات للتصدير. امسح شخصاً واحداً على الأقل أولاً.</string>
+    <string name="export_success">تم التصدير بنجاح!</string>
+    <string name="export_error">حدث خطأ أثناء التصدير: %1$s</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language_section">لغة الواجهة</string>
+    <string name="settings_layout_section">إعداد تخطيط الوثيقة</string>
+    <string name="settings_layout_desc">حدد الموضع المعتاد للصورة بالنسبة لرمز QR على وثائقك الورقية.</string>
+    <string name="settings_security_section">الأمان والخصوصية</string>
+    <string name="settings_security_desc">تُحفظ جميع البيانات الشخصية والصور حصرياً في التخزين الخاص للتطبيق على الجهاز، ولا يتم إرسال أي بيانات إلى خوادم خارجية.</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+</resources>

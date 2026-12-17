@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">QR ID Manager</string>
+    <string name="app_subtitle">Offline ID Document Scanner</string>
+
+    <string name="nav_back">Back</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_confirm_save">CONFIRM &amp; SAVE</string>
+    <string name="action_cancel_rescan">CANCEL / RESCAN</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_manual_crop">Manual Crop</string>
+
+    <string name="dashboard_badge_local">Secure Local Storage</string>
+    <string name="dashboard_registered_count_label">Registered People</string>
+    <string name="dashboard_scan_qr_button">SCAN QR CODE</string>
+    <string name="dashboard_scan_qr_desc">Detect QR Code and automatically extract portrait photo</string>
+    <string name="dashboard_people_button">REGISTERED PEOPLE</string>
+    <string name="dashboard_people_desc">Browse, search, edit, or delete records</string>
+    <string name="dashboard_export_button">EXPORT DATA</string>
+    <string name="dashboard_export_desc">Excel-compatible CSV or ZIP archive with photos</string>
+    <string name="dashboard_guide_title">Document Placement</string>
+    <string name="dashboard_guide_desc">Place the QR Code and portrait photo side by side inside the camera frame.</string>
+    <string name="dashboard_language_label">Language</string>
+
+    <string name="scanner_title">Scan Document</string>
+    <string name="scanner_instruction">Align the document containing the QR Code and photo inside the frame</string>
+    <string name="scanner_detecting">Searching for QR Code…</string>
+    <string name="scanner_processing">Extracting data and portrait photo…</string>
+    <string name="scanner_torch_on">Turn on flash</string>
+    <string name="scanner_torch_off">Turn off flash</string>
+    <string name="scanner_permission_title">Camera Permission Required</string>
+    <string name="scanner_permission_desc">Camera access is required to scan QR Codes and extract the portrait photograph in real time.</string>
+    <string name="scanner_permission_grant">Allow Camera</string>
+    <string name="scanner_permission_denied">Permission denied. Enable camera access in device settings.</string>
+    <string name="scanner_open_settings">Open Settings</string>
+    <string name="scanner_error_invalid_qr">Invalid or incomplete QR Code: %1$s</string>
+    <string name="scanner_error_duplicate_session">This QR Code was already scanned in this session.</string>
+    <string name="scanner_error_duplicate_db">This person is already registered in the database (%1$s %2$s).</string>
+    <string name="scanner_error_multiple_qr">Multiple QR Codes detected. Frame a single document.</string>
+    <string name="scanner_error_capture_failed">Capture failed. Please hold the device steady.</string>
+    <string name="scanner_error_low_light">Low light detected. Try enabling the flash.</string>
+    <string name="scanner_layout_chip">Layout: %1$s</string>
+
+    <string name="layout_auto">Automatic</string>
+    <string name="layout_photo_right">Photo on Right</string>
+    <string name="layout_photo_left">Photo on Left</string>
+    <string name="layout_photo_above">Photo Above</string>
+    <string name="layout_photo_below">Photo Below</string>
+
+    <string name="cropper_title">Crop Portrait Photo</string>
+    <string name="cropper_instruction">Move and resize the frame around the portrait</string>
+    <string name="cropper_apply">Apply Crop</string>
+    <string name="cropper_reset">Reset</string>
+    <string name="extraction_confidence_high">Auto-detect: High confidence</string>
+    <string name="extraction_confidence_medium">Auto-detect: Verify framing</string>
+    <string name="extraction_confidence_low">Uncertain portrait: Manual crop recommended</string>
+
+    <string name="confirm_title">Confirm Registration</string>
+    <string name="confirm_subtitle">Verify the extracted information and portrait before saving</string>
+    <string name="field_first_name">First Name</string>
+    <string name="field_last_name">Last Name</string>
+    <string name="field_dob">Date of Birth</string>
+    <string name="field_identifier">Identifier</string>
+    <string name="field_registration_date">Registration Date</string>
+    <string name="field_qr_raw">Raw QR Code Content</string>
+    <string name="field_photo">Portrait Photo</string>
+    <string name="confirm_saved_toast">Record saved successfully</string>
+    <string name="confirm_validation_error">First name and last name are required.</string>
+
+    <string name="people_title">Registered People</string>
+    <string name="people_search_hint">Search by first or last name…</string>
+    <string name="people_empty_title">No Records Yet</string>
+    <string name="people_empty_desc">Scan a document with a QR Code to register your first person.</string>
+    <string name="people_no_results">No results for "%1$s"</string>
+    <string name="people_count_format">%1$d record(s)</string>
+    <string name="sort_label">Sort by</string>
+    <string name="sort_date_desc">Newest first</string>
+    <string name="sort_date_asc">Oldest first</string>
+    <string name="sort_last_name_asc">Last Name (A → Z)</string>
+    <string name="sort_first_name_asc">First Name (A → Z)</string>
+
+    <string name="details_title">Identity Record</string>
+    <string name="details_id_format">ID #%1$d</string>
+    <string name="details_edit_title">Edit Information</string>
+    <string name="details_delete_title">Delete this record?</string>
+    <string name="details_delete_message">This will permanently remove %1$s %2$s and their photo from this device.</string>
+    <string name="details_deleted_toast">Record deleted</string>
+    <string name="details_updated_toast">Record updated</string>
+    <string name="details_photo_missing">Photo not found</string>
+
+    <string name="export_title">Export Data</string>
+    <string name="export_summary_title">Local Database Summary</string>
+    <string name="export_summary_desc">%1$d registered person(s) ready for export.</string>
+    <string name="export_csv_title">Export to CSV (Excel)</string>
+    <string name="export_csv_desc">UTF-8 semicolon-delimited spreadsheet compatible with Microsoft Excel.</string>
+    <string name="export_csv_button">EXPORT CSV FILE</string>
+    <string name="export_zip_title">Export Full ZIP Archive</string>
+    <string name="export_zip_desc">Includes the CSV spreadsheet and all linked photographs inside a photos/ folder.</string>
+    <string name="export_zip_button">EXPORT ZIP ARCHIVE</string>
+    <string name="export_empty_warning">No data to export. Scan at least one person first.</string>
+    <string name="export_success">Export completed successfully!</string>
+    <string name="export_error">Export error: %1$s</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_language_section">Interface Language</string>
+    <string name="settings_layout_section">Document Layout Configuration</string>
+    <string name="settings_layout_desc">Set the expected position of the portrait photo relative to the QR Code on your physical documents.</string>
+    <string name="settings_security_section">Security &amp; Privacy</string>
+    <string name="settings_security_desc">All personal data and photographs are stored strictly in private device storage. Nothing is ever sent to external servers.</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+</resources>

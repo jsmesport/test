@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">QR ID Manager</string>
+    <string name="app_subtitle">Numérisation d\'identité hors ligne</string>
+
+    <string name="nav_back">Retour</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_confirm_save">CONFIRMER ET ENREGISTRER</string>
+    <string name="action_cancel_rescan">ANNULER / RESCANNER</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_close">Fermer</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_manual_crop">Recadrage manuel</string>
+
+    <string name="dashboard_badge_local">Stockage local sécurisé</string>
+    <string name="dashboard_registered_count_label">Personnes enregistrées</string>
+    <string name="dashboard_scan_qr_button">SCANNER QR CODE</string>
+    <string name="dashboard_scan_qr_desc">Détecter le QR Code et extraire automatiquement la photo</string>
+    <string name="dashboard_people_button">PERSONNES ENREGISTRÉES</string>
+    <string name="dashboard_people_desc">Consulter, rechercher, modifier ou supprimer</string>
+    <string name="dashboard_export_button">EXPORTER LES DONNÉES</string>
+    <string name="dashboard_export_desc">CSV compatible Excel ou archive ZIP avec photos</string>
+    <string name="dashboard_guide_title">Placement du document</string>
+    <string name="dashboard_guide_desc">Placez le QR Code et la photo côte à côte dans le cadre de la caméra.</string>
+    <string name="dashboard_language_label">Langue</string>
+
+    <string name="scanner_title">Scanner un document</string>
+    <string name="scanner_instruction">Alignez le document contenant le QR Code et la photo dans le cadre</string>
+    <string name="scanner_detecting">Recherche d\'un QR Code…</string>
+    <string name="scanner_processing">Extraction des données et de la photo…</string>
+    <string name="scanner_torch_on">Activer le flash</string>
+    <string name="scanner_torch_off">Désactiver le flash</string>
+    <string name="scanner_permission_title">Autorisation caméra requise</string>
+    <string name="scanner_permission_desc">L\'accès à la caméra est nécessaire pour scanner les QR Codes et extraire la photo du document en temps réel.</string>
+    <string name="scanner_permission_grant">Autoriser la caméra</string>
+    <string name="scanner_permission_denied">Autorisation refusée. Activez la caméra dans les paramètres de l\'appareil.</string>
+    <string name="scanner_open_settings">Ouvrir les paramètres</string>
+    <string name="scanner_error_invalid_qr">QR Code invalide ou incomplet : %1$s</string>
+    <string name="scanner_error_duplicate_session">Ce QR Code vient déjà d\'être scanné dans cette session.</string>
+    <string name="scanner_error_duplicate_db">Cette personne est déjà enregistrée dans la base de données (%1$s %2$s).</string>
+    <string name="scanner_error_multiple_qr">Plusieurs QR Codes détectés. Centrez un seul document.</string>
+    <string name="scanner_error_capture_failed">Échec de la capture photo. Veuillez stabiliser l\'appareil.</string>
+    <string name="scanner_error_low_light">Lumière insuffisante détectée. Activez le flash.</string>
+    <string name="scanner_layout_chip">Disposition : %1$s</string>
+
+    <string name="layout_auto">Automatique</string>
+    <string name="layout_photo_right">Photo à droite</string>
+    <string name="layout_photo_left">Photo à gauche</string>
+    <string name="layout_photo_above">Photo au-dessus</string>
+    <string name="layout_photo_below">Photo en dessous</string>
+
+    <string name="cropper_title">Recadrage de la photo</string>
+    <string name="cropper_instruction">Déplacez et redimensionnez le cadre autour du portrait</string>
+    <string name="cropper_apply">Valider le cadrage</string>
+    <string name="cropper_reset">Réinitialiser</string>
+    <string name="extraction_confidence_high">Détection auto : Confiance élevée</string>
+    <string name="extraction_confidence_medium">Détection auto : Vérifiez le cadrage</string>
+    <string name="extraction_confidence_low">Portrait incertain : Recadrage recommandé</string>
+
+    <string name="confirm_title">Confirmer l\'enregistrement</string>
+    <string name="confirm_subtitle">Vérifiez les informations extraites et le portrait avant de sauvegarder</string>
+    <string name="field_first_name">Prénom</string>
+    <string name="field_last_name">Nom</string>
+    <string name="field_dob">Date de naissance</string>
+    <string name="field_identifier">Identifiant</string>
+    <string name="field_registration_date">Date d\'enregistrement</string>
+    <string name="field_qr_raw">Contenu brut du QR Code</string>
+    <string name="field_photo">Photo d\'identité</string>
+    <string name="confirm_saved_toast">Enregistrement sauvegardé avec succès</string>
+    <string name="confirm_validation_error">Le prénom et le nom sont obligatoires.</string>
+
+    <string name="people_title">Personnes enregistrées</string>
+    <string name="people_search_hint">Rechercher par nom ou prénom…</string>
+    <string name="people_empty_title">Aucun enregistrement</string>
+    <string name="people_empty_desc">Scannez un document avec QR Code pour enregistrer votre première fiche.</string>
+    <string name="people_no_results">Aucun résultat pour « %1$s »</string>
+    <string name="people_count_format">%1$d fiche(s)</string>
+    <string name="sort_label">Trier par</string>
+    <string name="sort_date_desc">Plus récents</string>
+    <string name="sort_date_asc">Plus anciens</string>
+    <string name="sort_last_name_asc">Nom (A → Z)</string>
+    <string name="sort_first_name_asc">Prénom (A → Z)</string>
+
+    <string name="details_title">Fiche d\'identité</string>
+    <string name="details_id_format">N° %1$d</string>
+    <string name="details_edit_title">Modifier les informations</string>
+    <string name="details_delete_title">Supprimer cette fiche ?</string>
+    <string name="details_delete_message">Cette action supprimera définitivement %1$s %2$s et sa photo associée de l\'appareil.</string>
+    <string name="details_deleted_toast">Fiche supprimée</string>
+    <string name="details_updated_toast">Fiche mise à jour</string>
+    <string name="details_photo_missing">Photo introuvable</string>
+
+    <string name="export_title">Exporter les données</string>
+    <string name="export_summary_title">Résumé de la base locale</string>
+    <string name="export_summary_desc">%1$d personne(s) enregistrée(s) prête(s) pour l\'exportation.</string>
+    <string name="export_csv_title">Exporter en CSV (Excel)</string>
+    <string name="export_csv_desc">Tableau structuré UTF-8 avec séparateur point-virgule compatible Microsoft Excel.</string>
+    <string name="export_csv_button">GÉNÉRER FICHIER CSV</string>
+    <string name="export_zip_title">Exporter en archive ZIP complète</string>
+    <string name="export_zip_desc">Contient le fichier CSV et toutes les photographies associées dans un dossier photos/.</string>
+    <string name="export_zip_button">GÉNÉRER ARCHIVE ZIP</string>
+    <string name="export_empty_warning">Aucune donnée à exporter. Scannez d\'abord au moins une personne.</string>
+    <string name="export_success">Exportation réussie !</string>
+    <string name="export_error">Erreur lors de l\'exportation : %1$s</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_language_section">Langue de l\'interface</string>
+    <string name="settings_layout_section">Configuration de mise en page du document</string>
+    <string name="settings_layout_desc">Définissez la position habituelle de la photo par rapport au QR Code sur vos documents physiques.</string>
+    <string name="settings_security_section">Sécurité et confidentialité</string>
+    <string name="settings_security_desc">Toutes les données personnelles et les photos sont stockées exclusivement dans l\'espace privé de l\'appareil. Aucune donnée n\'est envoyée vers un serveur externe.</string>
+    <string name="lang_fr">Français</string>
+    <string name="lang_ar">العربية</string>
+    <string name="lang_en">English</string>
+</resources>
